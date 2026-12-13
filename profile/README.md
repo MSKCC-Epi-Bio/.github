@@ -2,7 +2,7 @@
 
 # **MSKCC-Epi-Bio**
 
-*Last Updated 12/06/2026*
+*Last Updated 12/13/2026*
 
 This GitHub organization hosts code, presentations and other resources
 created by members of Memorial Sloan Kettering’s Department of
@@ -46,7 +46,7 @@ of SAS macros for common tasks such as creating a Table 1
 <td style="text-align: left;"><a
 href="https://github.com/MSKCC-Epi-Bio/gnomeR">gnomeR</a></td>
 <td style="text-align: center;"></td>
-<td style="text-align: center;">26</td>
+<td style="text-align: center;">27</td>
 <td style="text-align: center;">02/10/2026</td>
 <td style="text-align: left;">Package to wrangle and visualize genomic
 data in R</td>
@@ -54,7 +54,7 @@ data in R</td>
 <tr>
 <td style="text-align: left;"><a
 href="https://github.com/MSKCC-Epi-Bio/PROscorerTools">PROscorerTools</a></td>
-<td style="text-align: center;">35163</td>
+<td style="text-align: center;">35255</td>
 <td style="text-align: center;">3</td>
 <td style="text-align: center;">10/17/2023</td>
 <td style="text-align: left;">Tools to Score Patient-Reported Outcome
@@ -63,7 +63,7 @@ href="https://github.com/MSKCC-Epi-Bio/PROscorerTools">PROscorerTools</a></td>
 <tr>
 <td style="text-align: left;"><a
 href="https://github.com/MSKCC-Epi-Bio/SvyNom">SvyNom</a></td>
-<td style="text-align: center;">46636</td>
+<td style="text-align: center;">46725</td>
 <td style="text-align: center;">1</td>
 <td style="text-align: center;">04/28/2022</td>
 <td style="text-align: left;"></td>
@@ -71,7 +71,7 @@ href="https://github.com/MSKCC-Epi-Bio/SvyNom">SvyNom</a></td>
 <tr>
 <td style="text-align: left;"><a
 href="https://github.com/MSKCC-Epi-Bio/tidycmprsk">tidycmprsk</a></td>
-<td style="text-align: center;">340167</td>
+<td style="text-align: center;">341062</td>
 <td style="text-align: center;">28</td>
 <td style="text-align: center;">11/10/2026</td>
 <td style="text-align: left;"></td>
